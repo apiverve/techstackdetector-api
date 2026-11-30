@@ -11,7 +11,7 @@ namespace APIVerve.API.WebsiteTechStackDetector
     public class WebsiteTechStackDetectorQueryOptions
     {
         /// <summary>
-        /// The URL of the website to analyze
+        /// The URL of the website to analyze (a full URL or a bare domain such as example.com; https:// is assumed when no scheme is given)
         /// </summary>
         [JsonProperty("url")]
         public string Url { get; set; }
