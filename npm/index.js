@@ -30,7 +30,7 @@ class techstackdetectorWrapper {
         this.baseURL = 'https://api.apiverve.com/v1/techstackdetector';
 
         // Validation rules for parameters (generated from schema)
-        this.validationRules = {"url":{"type":"string","required":true,"format":"url"},"render":{"type":"boolean","required":false,"default":false}};
+        this.validationRules = {"url":{"type":"string","required":true},"render":{"type":"boolean","required":false,"default":false}};
     }
 
     /**
