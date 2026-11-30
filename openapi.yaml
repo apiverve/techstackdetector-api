@@ -30,7 +30,9 @@ paths:
           schema:
             type: string
           required: true
-          description: The URL of the website to analyze
+          description: >-
+            The URL of the website to analyze (a full URL or a bare domain such
+            as example.com; https:// is assumed when no scheme is given)
           example: https://wordpress.org
         - name: render
           in: query
