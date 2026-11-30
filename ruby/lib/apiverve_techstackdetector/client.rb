@@ -19,7 +19,7 @@ module APIVerve
       DEFAULT_TIMEOUT = 30
 
       # Validation rules for parameters
-      VALIDATION_RULES = { 'url' => { type: 'string', required: true, format: 'url' }, 'render' => { type: 'boolean', required: false } }
+      VALIDATION_RULES = { 'url' => { type: 'string', required: true }, 'render' => { type: 'boolean', required: false } }
 
       # Format validation patterns
       FORMAT_PATTERNS = {
