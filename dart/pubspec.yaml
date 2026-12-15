@@ -1,6 +1,6 @@
 name: apiverve_techstackdetector
 description: "Website Tech Stack Detector identifies the technologies a website runs on, such as its CMS, ecommerce platform, JavaScript framework, analytics, CDN and hosting, with categories and a confidence score for each. Paid plans add detected versions, CPE identifiers and a rendered mode that runs the page's JavaScript."
-version: 1.2.7
+version: 1.2.8
 homepage: https://apiverve.com/marketplace/techstackdetector?utm_source=dart&utm_medium=referral&utm_content=homepage
 repository: https://github.com/apiverve/techstackdetector-api/tree/main/dart
 
